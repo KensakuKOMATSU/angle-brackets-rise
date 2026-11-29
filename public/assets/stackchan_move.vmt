@@ -13,7 +13,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": 0,
@@ -28,7 +27,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": 45,
@@ -43,7 +41,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": -45,
@@ -58,7 +55,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": 0,
@@ -73,7 +69,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": 0,
@@ -88,7 +83,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": 0,
@@ -103,7 +97,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": 0,
@@ -118,7 +111,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": -60,
@@ -133,7 +125,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": 60,
@@ -148,7 +139,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": 0,
@@ -163,7 +153,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": 0,
@@ -179,7 +168,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": 0,
@@ -194,7 +182,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": -30,
@@ -209,7 +196,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": 30,
@@ -226,7 +212,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": 0,
@@ -241,7 +226,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": 0,
@@ -256,7 +240,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": 0,
@@ -271,7 +254,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": 0,
@@ -286,7 +268,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": 0,
@@ -301,7 +282,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": 0,
@@ -316,7 +296,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": 0,
@@ -331,7 +310,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": 0,
@@ -346,7 +324,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": 0,
@@ -361,7 +338,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": 0,
@@ -376,7 +352,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": 0,
@@ -391,7 +366,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": 0,
@@ -406,7 +380,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": 0,
@@ -421,7 +394,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": 0,
@@ -436,7 +408,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": 0,
@@ -451,7 +422,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": 0,
@@ -466,7 +436,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": 0,
@@ -481,7 +450,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": 0,
@@ -496,7 +464,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": 0,
@@ -511,7 +478,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": 0,
@@ -526,7 +492,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": 0,
@@ -541,7 +506,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": 0,
@@ -556,7 +520,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": 0,
@@ -571,7 +534,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": 0,
@@ -586,7 +548,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": 0,
@@ -601,7 +562,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": 0,
@@ -616,7 +576,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": 0,
@@ -631,7 +590,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": 45,
@@ -646,7 +604,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": 0,
@@ -661,7 +618,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": 0,
@@ -676,7 +632,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": 0,
@@ -691,7 +646,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": 60,
@@ -706,7 +660,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": -60,
@@ -721,7 +674,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": 0,
@@ -736,7 +688,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": 0,
@@ -751,7 +702,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": 20,
@@ -766,7 +716,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": 20,
@@ -781,7 +730,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": -20,
@@ -796,7 +744,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": -45,
@@ -811,7 +758,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": 45,
@@ -826,7 +772,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": 0,
@@ -841,7 +786,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": 0,
@@ -856,7 +800,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": 0,
@@ -871,7 +814,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": 0,
@@ -886,7 +828,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": 0,
@@ -901,7 +842,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": 0,
@@ -916,7 +856,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": 0,
@@ -931,7 +870,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": 0,
@@ -946,7 +884,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": 0,
@@ -961,7 +898,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": 0,
@@ -980,7 +916,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": 0,
@@ -995,7 +930,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": 45,
@@ -1010,7 +944,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": 0,
@@ -1025,7 +958,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": 0,
@@ -1041,7 +973,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": 0,
@@ -1056,7 +987,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": 45,
@@ -1071,7 +1001,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": 0,
@@ -1086,7 +1015,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": 0,
@@ -1102,7 +1030,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": -60,
@@ -1117,7 +1044,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": 60,
@@ -1133,7 +1059,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": -60,
@@ -1149,7 +1074,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": 0,
@@ -1165,7 +1089,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": 30,
@@ -1180,7 +1103,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": 60,
@@ -1195,7 +1117,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": 30,
@@ -1210,7 +1131,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": 0,
@@ -1225,7 +1145,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": -30,
@@ -1240,7 +1159,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": -60,
@@ -1255,7 +1173,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": -30,
@@ -1270,7 +1187,6 @@ NOTE X:−128〜128° Y:5〜85°
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_move",
     "data": {
       "servo": {
         "x": 0,

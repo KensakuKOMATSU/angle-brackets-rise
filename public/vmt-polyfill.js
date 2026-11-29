@@ -16,6 +16,23 @@ class DataCue extends VTTCue {
   }
 }
 
+class StreamCue extends DataCue {
+    // attributes
+    _stream;
+
+    // constructor
+    constructor(startTime, endTime, value, type, syncId) {
+        // DataCue
+        super(startTime, endTime, value, type);
+        // StreamCue
+        this._stream = syncId;
+    }
+
+    // stream
+    get syncId() {
+        return this._stream;
+    }
+}
 /**
  * type VmtData = {
  *   startTime: number; // start time（in seconds. double)
@@ -29,7 +46,7 @@ class DataCue extends VTTCue {
 // track タグの src 属性で設定された vmt ファイルを読み込む関数
 /**
  * 
- * @returns {Map<string, VmtData[]>} mapVmt - Map to store VMT data by 'for' attribute value
+ * @returns {Map<string, VmtData[]>} mapVmt - Map to store VMT data by 'src' attribute value
  */
 const loadVmtFiles = async () => {
   const mapVmt = new Map();
@@ -44,8 +61,10 @@ const loadVmtFiles = async () => {
     //tracks.forEach( async (track) => {
     for( const track of tracks ) {
       const vmtFile = track.src;
-      // obtain for attribute from track element
-      const forValue = track.getAttribute('for');
+      // obtain id attribute from track element
+      const trackId = track.getAttribute('id');
+      // enable track before loading cues - see MDN notes: https://developer.mozilla.org/en-US/docs/Web/API/TextTrack/mode#usage_notes
+      track.track.mode = "showing";
 
       // Fetch the VMT file
       try {
@@ -54,7 +73,7 @@ const loadVmtFiles = async () => {
         //console.log( data )
 
         const vmtData = parseVmtFile(data);
-        mapVmt.set(forValue, vmtData);
+        mapVmt.set(trackId, vmtData);
       } catch( e ) {
         console.error(`Error loading VMT file: ${vmtFile}`, e);
       }
@@ -101,7 +120,12 @@ const parseVmtFile = (data) => {
                 // jsonData の sync プロパティが存在する場合は、sync データを抽出
                 if (jsonData.sync && jsonData.sync.data && jsonData.sync.type ) {
                   if( typeof jsonData.sync.data === 'object' ) {
-                    vmtDatas.push( { startTime, endTime, data: jsonData.sync.data, type: jsonData.sync.type })
+                    let syncData = { startTime, endTime, data: jsonData.sync.data, type: jsonData.sync.type };
+                    // add sync id if present
+                    if (jsonData.sync.id) {
+                      syncData.id = jsonData.sync.id;
+                    }
+                    vmtDatas.push(syncData);
                   }
                 } else {
                   if( typeof jsonData === 'object' ) {
@@ -121,11 +145,13 @@ async function _loadVmtFiles() {
   const mapVmt = await loadVmtFiles();
 
   for( const [key, vmtDatas] of mapVmt.entries()) {
-    const trackElem = document.querySelector(`track[for="${key}"]`);
+    const trackElem = document.querySelector(`track[id="${key}"]`);
     if( trackElem && Array.isArray(vmtDatas) && vmtDatas.length > 0 ) {
       for( const vmtData of vmtDatas ) {
         if( typeof vmtData === 'object' && vmtData.startTime !== undefined && vmtData.endTime !== undefined && vmtData.data !== undefined ) {
-          const cue = new DataCue(vmtData.startTime, vmtData.endTime, vmtData.data, vmtData.type);
+          const cue = (vmtData.id !== undefined ?
+            new StreamCue(vmtData.startTime, vmtData.endTime, vmtData.data, vmtData.type, vmtData.id) :
+            new DataCue(vmtData.startTime, vmtData.endTime, vmtData.data, vmtData.type));
           cue.onenter = () => {
             //console.log(`Cue entered: %o, type: %s`, cue.value, cue.type);
           };

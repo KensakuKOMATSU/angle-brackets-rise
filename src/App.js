@@ -232,34 +232,38 @@ function App() {
     const defaultColor = "rgb(129, 140, 248)"; // 薄い紫色 (Indigo-300)
 
     for (const trackElement of trackElements) {
-      const forValue = trackElement.getAttribute("for");
+      const trackId = trackElement.getAttribute("id");
 
-      if (forValue && trackElement.track) {
+      if (trackId && trackElement.track) {
+        console.log("Add listener to track", trackId, trackElement.track.mode);
         trackElement.addEventListener("cuechange", async () => {
           const activeCues = trackElement.track.activeCues;
           if (activeCues && activeCues.length > 0) {
             const currentCue = activeCues[activeCues.length - 1]; // obtain DataCue
 
             if (currentCue.type === "org.webvmt.example.lighting") {
-              //_visualizerRef.current.updateColor( forValue, currentCue.value )
-              console.log("Current Cue for", forValue, ":", currentCue.value);
-              if (forValue === "left") {
+              // select action using cue sync id = left/right
+              //_visualizerRef.current.updateColor( currentCue.syncId, currentCue.value )
+              console.log("Current Cue for", currentCue.syncId, ":", currentCue.value);
+              if (currentCue.syncId === "left") {
                 _starsLeftRef.current.setColor(currentCue.value.color);
-              } else if (forValue === "right") {
+              } else if (currentCue.syncId === "right") {
                 _starsRightRef.current.setColor(currentCue.value.color);
               }
 
               if (_dmxRef.current && _dmxRef.current.connected) {
-                const dmxData = datacue2dmx(forValue, currentCue.value);
+                const dmxData = datacue2dmx(currentCue.syncId, currentCue.value);
                 _dmxRef.current.update(dmxData);
                 await _dmxRef.current.send();
               }
             } else if (currentCue.type === "org.webvmt.example.byebyeworldclapper") {
-              console.log("Current Cue for", forValue, ":", currentCue.value);
+              // select action using trackId = clap/eye/mouth
+              console.log("Current Cue for", trackId, ":", currentCue.value);
               if (_handleRobotRef.current && _handleRobotRef.current.connected) {
-                _handleRobotRef.current?.[forValue]?.(currentCue.value);
+                _handleRobotRef.current?.[trackId]?.(currentCue.value);
               }
             } else if (currentCue.type === "org.webvmt.example.stackchan") {
+              console.log("Current Cue for", trackId, ":", currentCue.value);
               await Promise.all(Object.entries(_stackChanRefs.current).map(async ([transport, wrapper]) => {
                 if (!wrapper?.connected) return;
                 try {
@@ -270,12 +274,12 @@ function App() {
               }));
             }
           } else {
-            //_visualizerRef.current.updateColor( forValue, { color: defaultColor } )
-            console.log("No active cues for", forValue, ". Reverting to default color.");
+            //_visualizerRef.current.updateColor( trackId, { color: defaultColor } )
+            console.log("No active cues for", trackId, ". Reverting to default color.");
             const defaultColor = "#666"; // 薄い紫色 (Indigo-300)
-            if (forValue === "left") {
+            if (trackId === "left") {
               _starsLeftRef.current.setColor(defaultColor);
-            } else if (forValue === "right") {
+            } else if (trackId === "right") {
               _starsRightRef.current.setColor(defaultColor);
             }
             if (_dmxRef.current && _dmxRef.current.connected) {
@@ -284,7 +288,7 @@ function App() {
             }
           }
         });
-        _visualizerRef.current.updateColor(forValue, { color: defaultColor });
+        _visualizerRef.current.updateColor(trackId, { color: defaultColor });
 
         _videoRef.current.addEventListener("play", async () => {
           setIsVideoPlayed(true);
@@ -419,14 +423,14 @@ function App() {
             >
               <source src="/assets/angle_brackets_rise.m4a" type="audio/mpeg" />
               <track ref={_trackRef} src="/assets/lyric.vtt" kind="subtitles" srcLang="en" label="English" default />
-              <track src="/assets/dmx-left.vmt" kind="metadata" htmlFor="left" default />
-              <track src="/assets/dmx-right.vmt" kind="metadata" htmlFor="right" default />
-              <track src="/assets/byebyeworldclapper_clap.vmt" kind="metadata" htmlFor="clap" default />
-              <track src="/assets/byebyeworldclapper_eye.vmt" kind="metadata" htmlFor="eye" default />
-              <track src="/assets/byebyeworldclapper_mouth.vmt" kind="metadata" htmlFor="mouth" default />
-              <track src="/assets/stackchan_mouth.vmt" kind="metadata" htmlFor="stackchan-mouth" default />
-              <track src="/assets/stackchan_move.vmt" kind="metadata" htmlFor="stackchan-move" default />
-              <track src="/assets/stackchan_face.vmt" kind="metadata" htmlFor="stackchan-face" default />
+              <track src="/assets/dmx-left.vmt" kind="metadata" id="left" />
+              <track src="/assets/dmx-right.vmt" kind="metadata" id="right" />
+              <track src="/assets/byebyeworldclapper_clap.vmt" kind="metadata" id="clap" />
+              <track src="/assets/byebyeworldclapper_eye.vmt" kind="metadata" id="eye" />
+              <track src="/assets/byebyeworldclapper_mouth.vmt" kind="metadata" id="mouth" />
+              <track src="/assets/stackchan_mouth.vmt" kind="metadata" id="stackchan-mouth" />
+              <track src="/assets/stackchan_move.vmt" kind="metadata" id="stackchan-move" />
+              <track src="/assets/stackchan_face.vmt" kind="metadata" id="stackchan-face" />
             </video>
           </div>
           <div className="dashboard">

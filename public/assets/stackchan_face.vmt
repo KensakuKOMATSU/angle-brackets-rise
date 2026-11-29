@@ -13,7 +13,6 @@ NOTE EYE
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_face",
     "data": {
       "expression": "sleepy"
     }
@@ -24,7 +23,6 @@ NOTE EYE
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_face",
     "data": {
       "expression": "neutral"
     }
@@ -35,7 +33,6 @@ NOTE EYE
 {
   "sync": {
     "type": "org.webvmt.example.stackchan",
-    "id": "stackchan_face",
     "data": {
       "expression": "sleepy"
     }
