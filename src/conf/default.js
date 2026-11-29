@@ -5,6 +5,6 @@ const map = {
 
 // set dmx configs for your dmx device.
 export const dmxConfigs = [
-    { id: 0, name: "light0", start_address: 1, map },
-    { id: 1, name: "light1", start_address: 10, map },
+    { id: 0, name: "left", start_address: 1, map },
+    { id: 1, name: "right", start_address: 10, map },
 ]

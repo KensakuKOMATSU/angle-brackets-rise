@@ -13,7 +13,6 @@ NOTE EYE
 {
   "sync": {
     "type": "org.webvmt.example.byebyeworldclapper",
-    "id": "clapper_eye",
     "data": {
       "action": "eye_0"
     }
@@ -24,7 +23,6 @@ NOTE EYE
 {
   "sync": {
     "type": "org.webvmt.example.byebyeworldclapper",
-    "id": "clapper_eye",
     "data": {
       "action": "eye_30"
     }
@@ -35,7 +33,6 @@ NOTE EYE
 {
   "sync": {
     "type": "org.webvmt.example.byebyeworldclapper",
-    "id": "clapper_eye",
     "data": {
       "action": "eye_100"
     }
@@ -46,7 +43,6 @@ NOTE EYE
 {
   "sync": {
     "type": "org.webvmt.example.byebyeworldclapper",
-    "id": "clapper_eye",
     "data": {
       "action": "eye_30"
     }
@@ -57,7 +53,6 @@ NOTE EYE
 {
   "sync": {
     "type": "org.webvmt.example.byebyeworldclapper",
-    "id": "clapper_eye",
     "data": {
       "action": "eye_100"
     }
@@ -68,7 +63,6 @@ NOTE EYE
 {
   "sync": {
     "type": "org.webvmt.example.byebyeworldclapper",
-    "id": "clapper_eye",
     "data": {
       "action": "eye_85"
     }
@@ -81,7 +75,6 @@ NOTE EYE
 {
   "sync": {
     "type": "org.webvmt.example.byebyeworldclapper",
-    "id": "clapper_eye",
     "data": {
       "action": "eye_70"
     }
@@ -92,7 +85,6 @@ NOTE EYE
 {
   "sync": {
     "type": "org.webvmt.example.byebyeworldclapper",
-    "id": "clapper_eye",
     "data": {
       "action": "eye_60"
     }
@@ -103,7 +95,6 @@ NOTE EYE
 {
   "sync": {
     "type": "org.webvmt.example.byebyeworldclapper",
-    "id": "clapper_eye",
     "data": {
       "action": "eye_50"
     }
@@ -114,7 +105,6 @@ NOTE EYE
 {
   "sync": {
     "type": "org.webvmt.example.byebyeworldclapper",
-    "id": "clapper_eye",
     "data": {
       "action": "eye_40"
     }
@@ -125,7 +115,6 @@ NOTE EYE
 {
   "sync": {
     "type": "org.webvmt.example.byebyeworldclapper",
-    "id": "clapper_eye",
     "data": {
       "action": "eye_30"
     }
@@ -136,7 +125,6 @@ NOTE EYE
 {
   "sync": {
     "type": "org.webvmt.example.byebyeworldclapper",
-    "id": "clapper_eye",
     "data": {
       "action": "eye_20"
     }
@@ -147,7 +135,6 @@ NOTE EYE
 {
   "sync": {
     "type": "org.webvmt.example.byebyeworldclapper",
-    "id": "clapper_eye",
     "data": {
       "action": "eye_15"
     }
@@ -158,7 +145,6 @@ NOTE EYE
 {
   "sync": {
     "type": "org.webvmt.example.byebyeworldclapper",
-    "id": "clapper_eye",
     "data": {
       "action": "eye_11"
     }
@@ -169,7 +155,6 @@ NOTE EYE
 {
   "sync": {
     "type": "org.webvmt.example.byebyeworldclapper",
-    "id": "clapper_eye",
     "data": {
       "action": "eye_9"
     }
@@ -180,7 +165,6 @@ NOTE EYE
 {
   "sync": {
     "type": "org.webvmt.example.byebyeworldclapper",
-    "id": "clapper_eye",
     "data": {
       "action": "eye_7"
     }
@@ -191,7 +175,6 @@ NOTE EYE
 {
   "sync": {
     "type": "org.webvmt.example.byebyeworldclapper",
-    "id": "clapper_eye",
     "data": {
       "action": "eye_5"
     }
@@ -202,7 +185,6 @@ NOTE EYE
 {
   "sync": {
     "type": "org.webvmt.example.byebyeworldclapper",
-    "id": "clapper_eye",
     "data": {
       "action": "eye_3"
     }
@@ -213,7 +195,6 @@ NOTE EYE
 {
   "sync": {
     "type": "org.webvmt.example.byebyeworldclapper",
-    "id": "clapper_eye",
     "data": {
       "action": "eye_2"
     }
@@ -225,7 +206,6 @@ NOTE EYE
 {
   "sync": {
     "type": "org.webvmt.example.byebyeworldclapper",
-    "id": "clapper_eye",
     "data": {
       "action": "eye_0"
     }
